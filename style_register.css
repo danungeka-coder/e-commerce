@@ -1,0 +1,109 @@
+body {
+    background: linear-gradient(120deg, #f6d365 0%, #fda085 100%);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    margin: 0;
+}
+
+.register-container {
+    background: #fff;
+    padding: 36px 32px;
+    border-radius: 16px;
+    box-shadow: 0 6px 32px rgba(253,160,133,0.16);
+    width: 100%;
+    max-width: 410px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.register-container h2 {
+    text-align: center;
+    margin-bottom: 22px;
+    color: #00a8f6;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.register-container form {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+}
+
+.register-container label {
+    font-size: 15px;
+    color: #555;
+    margin-bottom: 5px;
+    font-weight: 500;
+}
+
+.register-container input[type="text"],
+.register-container input[type="email"],
+.register-container input[type="password"] {
+    padding: 11px 13px;
+    border: 1.5px solid #00a8f6;
+    border-radius: 7px;
+    font-size: 15px;
+    outline: none;
+    transition: border-color 0.2s, box-shadow 0.2s;
+    width: 100%;
+    box-sizing: border-box;
+    background: #fdf6ee;
+}
+
+.register-container input:focus {
+    border-color: #0099ff;
+    box-shadow: 0 0 0 2px #fda08533;
+}
+
+.register-container button {
+    background: linear-gradient(90deg, #0099ff 0%, #00ecfd 100%);
+    color: #fff;
+    border: none;
+    padding: 12px 0;
+    border-radius: 7px;
+    font-size: 17px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background 0.2s, box-shadow 0.2s;
+    width: 100%;
+    margin-top: 10px;
+    box-shadow: 0 2px 8px rgba(253,160,133,0.10);
+}
+
+.register-container button:hover {
+    background: linear-gradient(90deg, #0099ff 0%, #00ccff 100%);
+    box-shadow: 0 4px 16px rgba(253,160,133,0.16);
+}
+
+.register-container a {
+    margin-top: 14px;
+    display: block;
+    text-align: center;
+    color: #00c3ff;
+    font-weight: 500;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+
+.register-container a:hover {
+    text-decoration: underline;
+    color: #00d9ff;
+}
+
+@media (max-width: 500px) {
+    .register-container {
+        padding: 22px 8px;
+        max-width: 98vw;
+    }
+}

@@ -1,0 +1,121 @@
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: linear-gradient(120deg, #f6d365 0%, #fda085 100%);
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+}
+
+h2 {
+    text-align: center;
+    color: #f6a700;
+    margin-top: 36px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+table {
+    margin: 28px auto 0 auto;
+    border-collapse: collapse;
+    width: 90%;
+    background: #fff;
+    box-shadow: 0 4px 18px rgba(253,160,133,0.10);
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+th, td {
+    padding: 14px 18px;
+    border-bottom: 1px solid #f6d365;
+    text-align: center;
+    font-size: 16px;
+}
+
+th {
+    background: linear-gradient(90deg, #fda085 0%, #f6d365 100%);
+    color: #fff;
+    font-weight: 700;
+    border: none;
+}
+
+tr:last-child td {
+    border-bottom: none;
+}
+
+tr:nth-child(even) {
+    background: #fdf6ee;
+}
+
+form {
+    width: 370px;
+    margin: 36px auto;
+    background: #fff;
+    padding: 28px 24px;
+    border-radius: 12px;
+    box-shadow: 0 4px 18px rgba(253,160,133,0.10);
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+label {
+    margin-bottom: 7px;
+    color: #f6a700;
+    font-weight: 600;
+    font-size: 15px;
+}
+
+input[type="text"], textarea {
+    width: 100%;
+    padding: 10px 12px;
+    margin-bottom: 10px;
+    border: 1.5px solid #f6d365;
+    border-radius: 6px;
+    font-size: 15px;
+    background: #fdf6ee;
+    transition: border-color 0.2s, box-shadow 0.2s;
+    outline: none;
+    resize: none;
+}
+
+input[type="text"]:focus, textarea:focus {
+    border-color: #fda085;
+    box-shadow: 0 0 0 2px #fda08533;
+}
+
+button[type="submit"] {
+    background: linear-gradient(90deg, #fda085 0%, #f6d365 100%);
+    color: #fff;
+    border: none;
+    padding: 12px 0;
+    border-radius: 7px;
+    font-size: 17px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background 0.2s, box-shadow 0.2s;
+    margin-top: 8px;
+    box-shadow: 0 2px 8px rgba(253,160,133,0.10);
+}
+
+button[type="submit"]:hover {
+    background: linear-gradient(90deg, #f6d365 0%, #fda085 100%);
+    box-shadow: 0 4px 16px rgba(253,160,133,0.16);
+}
+
+p {
+    text-align: center;
+    font-size: 16px;
+    color: #333;
+    margin-top: 18px;
+}
+
+@media (max-width: 700px) {
+    table {
+        width: 99%;
+        font-size: 14px;
+    }
+    form {
+        width: 98vw;
+        padding: 18px 4vw;
+    }
+}
